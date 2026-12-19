@@ -1,0 +1,250 @@
+{
+  "district": {
+    "name": "Чекмагушевский район",
+    "area": 1683.7,
+    "bbox": [
+      [
+        54.9047247,
+        54.1596246
+      ],
+      [
+        55.3548543,
+        55.1091521
+      ]
+    ]
+  },
+  "layers": [
+    {
+      "id": "srtm",
+      "file": "SRTM.tif",
+      "title": "Рельеф SRTM",
+      "description": "Цифровая модель высот",
+      "kind": "elevation",
+      "opacity": 75,
+      "bounds": [
+        [
+          53.99986425505595,
+          53.999722222
+        ],
+        [
+          55.000138889,
+          55.00042113161724
+        ]
+      ],
+      "mercatorBounds": [
+        6011221.58073126,
+        7170130.585574377,
+        6122618.873787235,
+        7361893.068620734
+      ],
+      "preview": "assets/rasters/srtm.png",
+      "thumb": "assets/rasters/srtm-thumb.png",
+      "source": "assets/rasters/srtm.tif",
+      "scalar": "assets/rasters/srtm-values.png",
+      "stats": {
+        "min": 89,
+        "max": 430,
+        "unit": "м"
+      },
+      "region": "Башкортостан",
+      "coverage": 217.55,
+      "size": [
+        400,
+        3601
+      ],
+      "bands": 1,
+      "crs": "WGS 84",
+      "bytes": 2885875
+    },
+    {
+      "id": "ndvi",
+      "file": "NDVI21.tiff",
+      "title": "Индекс NDVI",
+      "description": "Цветовая визуализация",
+      "kind": "ndvi",
+      "opacity": 80,
+      "bounds": [
+        [
+          54.96439762204757,
+          54.39709894923885
+        ],
+        [
+          55.033135979893174,
+          54.45010077332796
+        ]
+      ],
+      "mercatorBounds": [
+        6055457.355660587,
+        7354959.481087358,
+        6061357.4917293005,
+        7368299.788741025
+      ],
+      "preview": "assets/rasters/ndvi.png",
+      "thumb": "assets/rasters/ndvi-thumb.png",
+      "source": "assets/rasters/ndvi.tiff",
+      "scalar": null,
+      "stats": null,
+      "region": "Башкортостан",
+      "coverage": 25.92,
+      "size": [
+        295,
+        667
+      ],
+      "bands": 3,
+      "crs": "WGS 84",
+      "bytes": 97476
+    },
+    {
+      "id": "umbra",
+      "file": "umbra.tif",
+      "title": "Радар Umbra",
+      "description": "Радиолокационное изображение SAR",
+      "kind": "sar",
+      "opacity": 85,
+      "bounds": [
+        [
+          35.62131713381408,
+          139.705249423
+        ],
+        [
+          35.682501189999996,
+          139.7802168300882
+        ]
+      ],
+      "mercatorBounds": [
+        15551917.226915637,
+        4248639.522099628,
+        15560262.560498785,
+        4257021.511613596
+      ],
+      "preview": "assets/rasters/umbra.png",
+      "thumb": "assets/rasters/umbra-thumb.png",
+      "source": "assets/rasters/umbra.tif",
+      "scalar": null,
+      "stats": null,
+      "region": "Токио, Япония",
+      "coverage": 0,
+      "size": [
+        1500,
+        1224
+      ],
+      "bands": 4,
+      "crs": "WGS 84",
+      "bytes": 7351738
+    },
+    {
+      "id": "sentinel",
+      "file": "sentinal-2.tiff",
+      "title": "Sentinel-2",
+      "description": "Спутниковое изображение, RGB",
+      "kind": "rgb",
+      "opacity": 90,
+      "bounds": [
+        [
+          54.96439762204757,
+          54.39709894923885
+        ],
+        [
+          55.033135979893174,
+          54.45010077332796
+        ]
+      ],
+      "mercatorBounds": [
+        6055457.355660587,
+        7354959.481087358,
+        6061357.4917293005,
+        7368299.788741025
+      ],
+      "preview": "assets/rasters/sentinel.png",
+      "thumb": "assets/rasters/sentinel-thumb.png",
+      "source": "assets/rasters/sentinel.tiff",
+      "scalar": null,
+      "stats": null,
+      "region": "Башкортостан",
+      "coverage": 25.92,
+      "size": [
+        295,
+        667
+      ],
+      "bands": 3,
+      "crs": "WGS 84",
+      "bytes": 1158463
+    },
+    {
+      "id": "landsat",
+      "file": "LANDSAT1.tif",
+      "title": "Landsat",
+      "description": "Спутниковое изображение, RGB",
+      "kind": "rgb",
+      "opacity": 90,
+      "bounds": [
+        [
+          54.94199816450071,
+          54.325826549513714
+        ],
+        [
+          55.0553552307939,
+          54.54291981092718
+        ]
+      ],
+      "mercatorBounds": [
+        6047523.348415569,
+        7350617.267080962,
+        6071690.059730767,
+        7372616.854827133
+      ],
+      "preview": "assets/rasters/landsat.png",
+      "thumb": "assets/rasters/landsat-thumb.png",
+      "source": "assets/rasters/landsat.tif",
+      "scalar": null,
+      "stats": null,
+      "region": "Башкортостан",
+      "coverage": 162.81,
+      "size": [
+        260,
+        404
+      ],
+      "bands": 3,
+      "crs": "WGS 84 / UTM zone 40N",
+      "bytes": 631984
+    },
+    {
+      "id": "detail",
+      "file": "детальный 2.tif",
+      "title": "Детальный снимок",
+      "description": "Высокодетальное цветное изображение",
+      "kind": "rgb",
+      "opacity": 90,
+      "bounds": [
+        [
+          42.50673306134807,
+          -90.81000566444226
+        ],
+        [
+          42.51480791061391,
+          -90.79414810987187
+        ]
+      ],
+      "mercatorBounds": [
+        -10108923.5895,
+        5237190.4452,
+        -10107158.3346,
+        5238409.8547
+      ],
+      "preview": "assets/rasters/detail.png",
+      "thumb": "assets/rasters/detail-thumb.png",
+      "source": "assets/rasters/detail.tif",
+      "scalar": null,
+      "stats": null,
+      "region": "Айова, США",
+      "coverage": 0,
+      "size": [
+        1000,
+        800
+      ],
+      "bands": 4,
+      "crs": "WGS 84 / Pseudo-Mercator",
+      "bytes": 3202791
+    }
+  ]
+}
